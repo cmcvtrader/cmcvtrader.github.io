@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /cmcvtrader/admin/
 Sitemap: https://cmcvtrader.github.io/sitemap.xml
